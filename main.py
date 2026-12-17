@@ -9,3 +9,7 @@ def home():
 @app.get("/health")
 def health():
     return {"status": "healthy"}
+
+@app.get("/about")
+def about():
+    return {"message": "My FastAPI deployment practical"}
